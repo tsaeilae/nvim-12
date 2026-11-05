@@ -21,6 +21,7 @@ vim.pack.add({
 	-- ------ File navigation --------------------------------------------------
 	{ src = "https://github.com/nvim-neo-tree/neo-tree.nvim", version = vim.version.range("3") },
 	{ src = "https://github.com/MunifTanjim/nui.nvim" },
+	{ src = "https://github.com/folke/flash.nvim" },
 	{ src = "https://github.com/mbbill/undotree" },
 	-- ------ UI --------------------------------------------------------------
 	{ src = "https://github.com/nvim-lualine/lualine.nvim" },
@@ -54,6 +55,7 @@ safe_require("indent-blankline")
 safe_require("scrollEOF")
 safe_require("neoscroll")
 safe_require("neotree")
+safe_require("flash")
 safe_require("opencode")
 safe_require("snacks")
 safe_require("conform")
