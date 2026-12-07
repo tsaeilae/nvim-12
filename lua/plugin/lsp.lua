@@ -5,6 +5,7 @@ require("mason-lspconfig").setup()
 require("mason-tool-installer").setup({
 	ensure_installed = {
 		"cssls",
+		"css-variables-language-server",
 		"emmet_ls",
 		"lua_ls",
 		"prettier",
@@ -77,7 +78,7 @@ vim.lsp.config("emmet_ls", {
 	filetypes = { "html" },
 })
 
-vim.lsp.enable({ "cssls", "emmet_ls", "prettier", "prettierd", "lua_ls", "ts_ls" })
+vim.lsp.enable({ "css_variables", "cssls", "emmet_ls", "prettier", "prettierd", "lua_ls", "ts_ls" })
 
 -- diagnostic config
 -- See :help vim.diagnostic.Opts
